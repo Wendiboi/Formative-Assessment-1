@@ -1,0 +1,2 @@
+Attached are the questions in their respective folders for Reefe Ivins Formative Assessment 1 SDT621.
+Download the whole GitHub repo and in visual studio just select the respective solutions from each folder.
